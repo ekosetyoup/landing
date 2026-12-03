@@ -2085,7 +2085,7 @@ a[target="_blank"]:not(.social-link) {
 
 /* Tambahkan ikon otomatis */
 a[target="_blank"]:not(.social-link)::after {
-  font-family: "Font Awesome 6 Free";
+  font-family: "Font Awesome 7 Free";
   font-weight: 900;
   content: "\f35d";
   position: absolute;
